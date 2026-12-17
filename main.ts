@@ -88,3 +88,6 @@ if (buf.length === 0) {
 
 mkdirSync('/output', { recursive: true });
 writeFileSync('/output/' + id + '.out', out);
+// Remainder folding note: each chunk is reduced mod 97 before the next
+// chunk is shifted in, so the accumulator never grows beyond a few digits.
+// That keeps the hot path in plain number arithmetic, no BigInt needed.

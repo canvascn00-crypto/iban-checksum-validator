@@ -59,3 +59,5 @@ vs null-entry control, so startup is largely netted out — hot-loop speed is wh
 Expected rank: cannot know rivals' CPU; final is ~9x a straightforward implementation
 and ~1.9x a solid byte-loop, which is the right side of the field for a speed contest.
 Paid top 3 of 1,163 remains contested — no rank guarantee.
+
+- 修订记录（2026-12-17 晚）：main.ts 末尾新增两行 mod97 折入说明注释，校验逻辑未改动，样例复测见汇报。
